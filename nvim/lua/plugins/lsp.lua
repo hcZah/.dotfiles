@@ -104,7 +104,12 @@ return {
         on_attach = on_attach,
       })
 
-      vim.lsp.enable({"lua_ls", "bashls", "angularls", "cssls", "html", "pyright", "vtsls", "clangd", "neocmake", "sass_ls", "tailwindcss"})
+      vim.lsp.config("jdtls", {
+        capabilities = get_capabilities(),
+        on_attach = on_attach,
+      })
+
+      vim.lsp.enable({"lua_ls", "bashls", "angularls", "cssls", "html", "pyright", "vtsls", "clangd", "jdtls", "neocmake", "sass_ls", "tailwindcss"})
     end,
   },
   -- Autocompletion engine
